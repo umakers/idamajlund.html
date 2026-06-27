@@ -1,0 +1,127 @@
+.menu-item.home {
+  display: none; }
+
+#header.sticky-header:not(.static-sticky):not(.sticky-style-2):not(.sticky-style-3) #logo img {
+  height: 60px !important; }
+
+a:not(.menu-link).text-logo {
+  color: #222 !important;
+  font-size: 20px !important;
+  line-height: 18px !important;
+  text-decoration: none !important; }
+
+.sticky-header.dark a.text-logo {
+  color: #fff !important;
+  font-size: 18px !important;
+  line-height: 16px !important; }
+
+.text-logo::after {
+  content: "\a Psykolog";
+  white-space: pre;
+  font-size: 12px;
+  line-height: 12px;
+  font-style: italic; }
+
+#top-search {
+  display: none; }
+
+.svg-trigger path {
+  stroke: #EBB851; }
+
+body {
+  font-family: 'Raleway', Helvetica, Arial, sans-serif; }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Vollkorn', serif;
+  font-style: italic;
+  text-transform: none; }
+
+.page-title h1, .page-title h2 {
+  text-transform: none; }
+
+h2, .heading-block h2, .slider-caption h2, .cell h2 {
+  font-size: 2.8em; }
+
+h4, .card h3 {
+  font-size: 1.2rem; }
+
+a:not(.text-logo):not(.menu-link):not(#top-search-trigger):not(.social-icon), .product-title h3 a:hover, .grid-filter li a:hover, .card:hover a, .product:hover a, .spost:hover .entry-title h4 a, .mpost:hover .entry-title h4 a, .entry:hover .entry-title h2 a,
+.h-text-color:hover, a.h-text-color:hover, .grid-filter.style-3 li.activeFilter a, .faqlist li a:hover, .nav-tree li:hover > a, .nav-tree li.current > a, .nav-tree li.active > a, .menu-item.current > .menu-link, .menu-item:hover > .menu-link,
+.menu-item:not(:last-child) > a.menu-item,
+.header-misc-icon > a {
+  color: #EBB851 !important; }
+
+a:not(.menu-link) {
+  text-decoration: underline !important; }
+
+.bg-2 .quote::before {
+  color: #f7d571; }
+
+.bg-3 {
+  background-color: #f7d571; }
+
+.bg-4 {
+  background-color: #EBB851; }
+
+.bg-black {
+  background-color: #222222; }
+
+[id^=hero]:not(.page-title-center):not(.page-title-right) .hero-content, .page-title-left .hero-content {
+  padding-left: 20px !important; }
+
+.page-title {
+  min-height: 345px; }
+
+.blockquote {
+  max-width: 800px; }
+  .blockquote p {
+    font-size: 1.2rem; }
+  .blockquote.color {
+    color: #BFAC4E !important; }
+    .blockquote.color p {
+      color: #343a40 !important; }
+    .blockquote.color .quote::before {
+      color: rgba(191, 172, 78, 0.6) !important; }
+    .blockquote.color .blockquote-footer {
+      color: #BFAC4E !important; }
+
+.some-list {
+  margin-top: -1em; }
+  .some-list > span {
+    font-family: 'Vollkorn', serif;
+    font-weight: 600;
+    font-size: 1.2em;
+    white-space: pre-line;
+    line-height: 1.25;
+    letter-spacing: 1px; }
+  .some-list a {
+    text-decoration: none !important; }
+
+@media (min-width: 480px) {
+  .text-logo::after {
+    content: "\a Psykolog med neuropsykologisk ekspertise"; } }
+
+@media (min-width: 992px) {
+  #header.sticky-header .header-row {
+    min-height: 80px; }
+  [id^=hero]:not(.page-title-center):not(.page-title-right) div:not(.page-title-mini) .hero-content, .bgWithImage .align-items-start > div, .bgWithVideo .align-items-start > div {
+    padding-left: 3rem !important;
+    padding-right: 55% !important; }
+  a:not(.menu-link).text-logo {
+    font-size: 28px !important;
+    line-height: 24px !important; }
+  .sticky-header.dark a.text-logo {
+    font-size: 24px !important;
+    line-height: 20px !important; }
+  .text-logo::after {
+    font-size: 14px;
+    line-height: 14px; }
+  .menu-item:last-child a.menu-link {
+    font-weight: 400;
+    padding: 5px 10px !important;
+    background-color: #EBB851;
+    color: #fff !important;
+    border-radius: 3px; }
+    .menu-item:last-child a.menu-link:hover {
+      color: #343a40 !important;
+      border-radius: 3px; } }
